@@ -34,4 +34,4 @@ The original core is licensed GPL-2.0. Please follow it if you redistribute this
 - **Real-time clock and save types.** Handled per game, from each game's header.
 - **Turbo.** Removes the CPU's wait cycles. It is on by default and can be turned off.
 
-ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
