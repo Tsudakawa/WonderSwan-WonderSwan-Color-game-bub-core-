@@ -1,0 +1,66 @@
+{
+    "files":  [
+                  {
+                      "id":  0,
+                      "label":  "Game",
+                      "user_selected":  true,
+                      "extensions":  [
+                                         "ws",
+                                         "wsc",
+                                         "WS",
+                                         "WSC"
+                                     ],
+                      "optional":  false,
+                      "read_only":  true,
+                      "address":  "0x30000000",
+                      "max_size":  "0x1000000",
+                      "max_transfer_speed":  10000
+                  },
+                  {
+                      "id":  1,
+                      "label":  "Boot ROM",
+                      "filename":  "boot.rom",
+                      "optional":  false,
+                      "read_only":  true,
+                      "address":  "0x10000000",
+                      "exact_size":  "0x1000",
+                      "max_transfer_speed":  10000
+                  },
+                  {
+                      "id":  2,
+                      "label":  "Color Boot ROM",
+                      "filename":  "boot1.rom",
+                      "optional":  false,
+                      "read_only":  true,
+                      "address":  "0x20000000",
+                      "exact_size":  "0x2000",
+                      "max_transfer_speed":  10000
+                  },
+                  {
+                      "id":  3,
+                      "label":  "SRAM Save",
+                      "dependent_on_0":  true,
+                      "extensions":  [
+                                         "sav"
+                                     ],
+                      "optional":  true,
+                      "read_only":  false,
+                      "initialize":  true,
+                      "address":  "0x40000000",
+                      "max_size":  "0x80000"
+                  },
+                  {
+                      "id":  4,
+                      "label":  "EEPROM Save",
+                      "dependent_on_0":  true,
+                      "extensions":  [
+                                         "eep"
+                                     ],
+                      "optional":  true,
+                      "read_only":  false,
+                      "initialize":  true,
+                      "address":  "0x60000000",
+                      "max_size":  "0x800"
+                  }
+              ]
+}

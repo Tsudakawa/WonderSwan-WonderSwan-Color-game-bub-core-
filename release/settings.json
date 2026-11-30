@@ -1,0 +1,450 @@
+{
+    "settings": [
+        {
+            "id": 1,
+            "label": "Color mode",
+            "address": "0x00000000",
+            "default": "0x0",
+            "type": "list",
+            "items": [
+                {
+                    "label": "Auto (from the game)",
+                    "value": "0x0"
+                },
+                {
+                    "label": "Mono",
+                    "value": "0x1"
+                },
+                {
+                    "label": "Color",
+                    "value": "0x2"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "label": "Turbo",
+            "address": "0x00000004",
+            "default": "0x1",
+            "type": "checkbox",
+            "value": "0x1"
+        },
+        {
+            "id": 3,
+            "label": "Scaling",
+            "address": "0x00000008",
+            "default": "0x2",
+            "type": "list",
+            "items": [
+                {
+                    "label": "Integer",
+                    "value": "0x0"
+                },
+                {
+                    "label": "Integer 2x",
+                    "value": "0x1"
+                },
+                {
+                    "label": "Integer 3x",
+                    "value": "0x2"
+                },
+                {
+                    "label": "Fullscreen",
+                    "value": "0x4"
+                }
+            ]
+        },
+        {
+            "id": 30,
+            "label": "Volume Boost",
+            "address": "0x0000000C",
+            "default": "0x2",
+            "type": "list",
+            "items": [
+                {
+                    "label": "2x",
+                    "value": "0x0"
+                },
+                {
+                    "label": "4x",
+                    "value": "0x1"
+                },
+                {
+                    "label": "8x (Default)",
+                    "value": "0x2"
+                },
+                {
+                    "label": "16x",
+                    "value": "0x3"
+                }
+            ]
+        },
+        {
+            "id": 31,
+            "label": "Tate Mode",
+            "address": "0x00000010",
+            "default": "0x0",
+            "type": "list",
+            "items": [
+                {
+                    "label": "Off (upright)",
+                    "value": "0x0"
+                },
+                {
+                    "label": "Tate (left)",
+                    "value": "0x1"
+                },
+                {
+                    "label": "Tate (right)",
+                    "value": "0x2"
+                },
+                {
+                    "label": "Left + D-pad",
+                    "value": "0x3"
+                },
+                {
+                    "label": "Right + Dpad",
+                    "value": "0x4"
+                }
+            ]
+        },
+        {
+            "id": 32,
+            "label": "Smooth Edges",
+            "address": "0x00000014",
+            "default": "0x0",
+            "type": "list",
+            "items": [
+                {
+                    "label": "Off",
+                    "value": "0x0"
+                },
+                {
+                    "label": "On",
+                    "value": "0x1"
+                }
+            ]
+        },
+        {
+            "id": 33,
+            "label": "Screen Effect",
+            "address": "0x00000018",
+            "default": "0x0",
+            "type": "list",
+            "items": [
+                {
+                    "label": "Off",
+                    "value": "0x0"
+                },
+                {
+                    "label": "Scanlines (light)",
+                    "value": "0x1"
+                },
+                {
+                    "label": "Scanlines (heavy)",
+                    "value": "0x2"
+                },
+                {
+                    "label": "LCD grid",
+                    "value": "0x4"
+                },
+                {
+                    "label": "Light + grid",
+                    "value": "0x5"
+                },
+                {
+                    "label": "Heavy + grid",
+                    "value": "0x6"
+                }
+            ]
+        },
+        {
+            "id": 35,
+            "label": "Color Tint",
+            "address": "0x00000020",
+            "default": "0x0",
+            "type": "list",
+            "items": [
+                {
+                    "label": "Off",
+                    "value": "0x0"
+                },
+                {
+                    "label": "Gray",
+                    "value": "0x1"
+                },
+                {
+                    "label": "Green",
+                    "value": "0x2"
+                },
+                {
+                    "label": "Sepia",
+                    "value": "0x3"
+                }
+            ]
+        },
+        {
+            "id": 37,
+            "label": "Show FPS / Refresh",
+            "address": "0x00000028",
+            "default": "0x0",
+            "type": "list",
+            "items": [
+                {
+                    "label": "Off",
+                    "value": "0x0"
+                },
+                {
+                    "label": "On",
+                    "value": "0x1"
+                }
+            ]
+        },
+        {
+            "id": 38,
+            "label": "Button A",
+            "address": "0x0000002C",
+            "default": "0x0",
+            "type": "list",
+            "items": [
+                {
+                    "label": "WS A",
+                    "value": "0x0"
+                },
+                {
+                    "label": "WS B",
+                    "value": "0x1"
+                },
+                {
+                    "label": "WS Y1",
+                    "value": "0x2"
+                },
+                {
+                    "label": "WS Y2",
+                    "value": "0x3"
+                },
+                {
+                    "label": "WS Y3",
+                    "value": "0x4"
+                },
+                {
+                    "label": "WS Y4",
+                    "value": "0x5"
+                },
+                {
+                    "label": "WS Start",
+                    "value": "0x6"
+                },
+                {
+                    "label": "None",
+                    "value": "0x7"
+                }
+            ]
+        },
+        {
+            "id": 39,
+            "label": "Button B",
+            "address": "0x00000030",
+            "default": "0x1",
+            "type": "list",
+            "items": [
+                {
+                    "label": "WS A",
+                    "value": "0x0"
+                },
+                {
+                    "label": "WS B",
+                    "value": "0x1"
+                },
+                {
+                    "label": "WS Y1",
+                    "value": "0x2"
+                },
+                {
+                    "label": "WS Y2",
+                    "value": "0x3"
+                },
+                {
+                    "label": "WS Y3",
+                    "value": "0x4"
+                },
+                {
+                    "label": "WS Y4",
+                    "value": "0x5"
+                },
+                {
+                    "label": "WS Start",
+                    "value": "0x6"
+                },
+                {
+                    "label": "None",
+                    "value": "0x7"
+                }
+            ]
+        },
+        {
+            "id": 40,
+            "label": "Button X",
+            "address": "0x00000034",
+            "default": "0x2",
+            "type": "list",
+            "items": [
+                {
+                    "label": "WS A",
+                    "value": "0x0"
+                },
+                {
+                    "label": "WS B",
+                    "value": "0x1"
+                },
+                {
+                    "label": "WS Y1",
+                    "value": "0x2"
+                },
+                {
+                    "label": "WS Y2",
+                    "value": "0x3"
+                },
+                {
+                    "label": "WS Y3",
+                    "value": "0x4"
+                },
+                {
+                    "label": "WS Y4",
+                    "value": "0x5"
+                },
+                {
+                    "label": "WS Start",
+                    "value": "0x6"
+                },
+                {
+                    "label": "None",
+                    "value": "0x7"
+                }
+            ]
+        },
+        {
+            "id": 41,
+            "label": "Button Y",
+            "address": "0x00000038",
+            "default": "0x3",
+            "type": "list",
+            "items": [
+                {
+                    "label": "WS A",
+                    "value": "0x0"
+                },
+                {
+                    "label": "WS B",
+                    "value": "0x1"
+                },
+                {
+                    "label": "WS Y1",
+                    "value": "0x2"
+                },
+                {
+                    "label": "WS Y2",
+                    "value": "0x3"
+                },
+                {
+                    "label": "WS Y3",
+                    "value": "0x4"
+                },
+                {
+                    "label": "WS Y4",
+                    "value": "0x5"
+                },
+                {
+                    "label": "WS Start",
+                    "value": "0x6"
+                },
+                {
+                    "label": "None",
+                    "value": "0x7"
+                }
+            ]
+        },
+        {
+            "id": 42,
+            "label": "Button L",
+            "address": "0x0000003C",
+            "default": "0x4",
+            "type": "list",
+            "items": [
+                {
+                    "label": "WS A",
+                    "value": "0x0"
+                },
+                {
+                    "label": "WS B",
+                    "value": "0x1"
+                },
+                {
+                    "label": "WS Y1",
+                    "value": "0x2"
+                },
+                {
+                    "label": "WS Y2",
+                    "value": "0x3"
+                },
+                {
+                    "label": "WS Y3",
+                    "value": "0x4"
+                },
+                {
+                    "label": "WS Y4",
+                    "value": "0x5"
+                },
+                {
+                    "label": "WS Start",
+                    "value": "0x6"
+                },
+                {
+                    "label": "None",
+                    "value": "0x7"
+                }
+            ]
+        },
+        {
+            "id": 43,
+            "label": "Button R",
+            "address": "0x00000040",
+            "default": "0x5",
+            "type": "list",
+            "items": [
+                {
+                    "label": "WS A",
+                    "value": "0x0"
+                },
+                {
+                    "label": "WS B",
+                    "value": "0x1"
+                },
+                {
+                    "label": "WS Y1",
+                    "value": "0x2"
+                },
+                {
+                    "label": "WS Y2",
+                    "value": "0x3"
+                },
+                {
+                    "label": "WS Y3",
+                    "value": "0x4"
+                },
+                {
+                    "label": "WS Y4",
+                    "value": "0x5"
+                },
+                {
+                    "label": "WS Start",
+                    "value": "0x6"
+                },
+                {
+                    "label": "None",
+                    "value": "0x7"
+                }
+            ]
+        }
+    ]
+}

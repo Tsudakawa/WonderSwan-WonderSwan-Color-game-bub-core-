@@ -1,0 +1,12 @@
+{
+    "min_firmware": "1.1.0-beta.4",
+  "metadata": {
+    "id": "Toadym.wonderswan",
+    "name": "WonderSwan",
+    "version": "1.0.0",
+    "author": "MiSTer / Toadym"
+  },
+  "bitstreams": [
+    { "target": "gamebub_rev4", "filename": "wonderswan_rev4.bit" }
+  ]
+}
